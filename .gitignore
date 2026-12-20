@@ -1,0 +1,28 @@
+# macOS — Finder metadata
+.DS_Store
+._*
+
+# Windows — thumbnail caches and folder settings
+Thumbs.db
+Desktop.ini
+
+# JetBrains (IntelliJ IDEA, WebStorm) — local project settings
+.idea/
+*.iml
+*.iws
+
+# Editors — temporary files and backups
+*.swp
+*.swo
+*~
+
+# Local environment — keep templates that contain no secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+
+# Runtime logs
+*.log
